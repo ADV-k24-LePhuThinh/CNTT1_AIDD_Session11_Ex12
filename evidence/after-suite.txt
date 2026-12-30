@@ -1,0 +1,13 @@
+✔ S1: đặt lịch cho buổi họp sắp tới (384.6456ms)
+✔ S2: hủy được lịch chưa bắt đầu (312.8458ms)
+✔ S3: khung giờ đã hủy đặt lại được (272.9465ms)
+✔ S4: hủy lịch đã qua bị từ chối (242.9903ms)
+✔ S5: hủy lịch đúng lúc bắt đầu bị từ chối (304.6818ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1701.8621

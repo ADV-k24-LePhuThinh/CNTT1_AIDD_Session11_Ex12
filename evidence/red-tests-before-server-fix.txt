@@ -1,0 +1,51 @@
+✔ S1: đặt lịch cho buổi họp sắp tới (341.7164ms)
+✖ S2: hủy được lịch chưa bắt đầu (246.2745ms)
+✖ S3: khung giờ đã hủy đặt lại được (303.943ms)
+✔ S4: hủy lịch đã qua bị từ chối (248.527ms)
+✔ S5: hủy lịch đúng lúc bắt đầu bị từ chối (237.6444ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 3
+ℹ fail 2
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1581.6732
+
+✖ failing tests:
+
+test at tests\cancel.test.js:30:1
+✖ S2: hủy được lịch chưa bắt đầu (246.2745ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  409 !== 200
+  
+      at TestContext.<anonymous> (file:///D:/Work/Rikkei/AI%20Driven/BT/BT11/ex12/app/tests/cancel.test.js:34:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 409,
+    expected: 200,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests\cancel.test.js:39:1
+✖ S3: khung giờ đã hủy đặt lại được (303.943ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  409 !== 200
+  
+      at TestContext.<anonymous> (file:///D:/Work/Rikkei/AI%20Driven/BT/BT11/ex12/app/tests/cancel.test.js:42:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 409,
+    expected: 200,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
